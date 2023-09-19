@@ -57,3 +57,4 @@ https://github.com/sabudanakichdi/to-do-list-with-friends
 -          Codacy: Code Coverage and Quality
 <b>Continuous Integration/Continuous Deployment (CI/CD):</b>
 -           Set up Azure DevOps pipelines for automated testing, deployment, and monitoring.
+![Azure CI/CD Flow](https://github.com/sabudanakichdi/to-do-list-with-friends/blob/main/images/WeDoApp_CICD.jpg)
