@@ -41,7 +41,7 @@ To build "We Do List," we'll utilize the following technology stack:
 <b>Analytics and Reporting:</b> Provide insights into task completion rates, group productivity, and individual contributions.
 <b>Notifications:</b> Implement email and push notifications for task updates, reminders, and important announcements.
 
-##Technology Feature:
+## Technology Feature:
 <b>Code Management and Versioning:</b> Github
 https://github.com/sabudanakichdi/to-do-list-with-friends
 <b>Authentication and Security:</b>
