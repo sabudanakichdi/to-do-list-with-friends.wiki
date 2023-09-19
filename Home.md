@@ -1,60 +1,39 @@
-# We Do List
-To-Do List App - With Friends
-
-## Description: 
+## Project Overview
 "We Do List" is a collaborative task management platform designed to help groups of people coordinate and manage tasks efficiently. Whether it's a project team, a household, a club, or any group with shared responsibilities, this platform will provide a centralized hub for task organization, delegation, tracking, and communication. Users can create and manage tasks, assign them to friends, set deadlines, and monitor progress, all while fostering effective collaboration.
 
-## Mission Statement:
-> "Our mission is to simplify task management and enhance collaboration within groups by providing a user-friendly and feature-rich platform. We aim to help friends and communities organize their work, improve productivity, and achieve their goals together."
+## Roles
 
-## Tech Stack:
-To build "We Do List," we'll utilize the following technology stack:
--	MERN Stack:
-	- MongoDB: For storing task data and user information.
-	- Express.js: To create the backend API and handle routing.
-	- React.js: To develop the frontend user interface.
-	- Node.js: For server-side scripting and application logic.
--	Project Management:
-	- JIRA: To track User Stories and project velocity through out 4 sprints.
--	Azure Cloud Services:
-	- Azure App Service: To host the web application and backend server.
-	- Azure Active Directory: For user authentication and authorization.
-	- Azure Functions: For serverless functionality, such as email notifications or background tasks.
-	- Azure DevOps: For CI/CD pipelines and project management.
- - 	Codacy: Code Coverage and Quality
+- Project Lead:
+- Project Manager:
+- Development Lead:
+- Architect:
+- Developers:
+- DevOps lead:
+- Test Lead:
+- UX Designer:
+- Risk Management:
+- Requirements Engineer:
 
-## Key features:
+## Communications Plan
 
-<b>User Authentication:</b> Users can create accounts or sign in using email, social media accounts, or single sign-on (SSO) options.
-<b>Dashboard:</b> A personalized dashboard where users can create, manage, and view their task lists. Users can also join or create groups for collaborative task management.
-<b>Task Management:</b>
--          Create Tasks: Users can add tasks to their personal lists or group lists.
--          Prioritization: Tasks can be assigned priorities and due dates.
--          Task Categories: Organize tasks into categories or projects.
--          Status Updates: Users can mark tasks as completed or in progress.
-<b>Collaboration:</b>
--          Group Lists: Create lists that are accessible to specific groups of users.
--          Task Assignment: Assign tasks to specific individuals within the group.
--          Comments: Users can leave comments on tasks to discuss details or updates.
-<b>Notifications:</b> Receive notifications for task assignments and updates using push notification and emails.
-<b>Search and Filters:</b> Enable users to search for tasks and apply filters based on various criteria.
-<b>Analytics and Reporting:</b> Provide insights into task completion rates, group productivity, and individual contributions.
-<b>Notifications:</b> Implement email and push notifications for task updates, reminders, and important announcements.
 
-## Technology Feature:
-<b>Code Management and Versioning:</b> Github
-https://github.com/sabudanakichdi/to-do-list-with-friends
-<b>Authentication and Security:</b>
--          Implement JWT (JSON Web Tokens) for secure authentication.
--          Ensure data encryption in transit and at rest.
--          Implement role-based access control (RBAC) using Azure AD for user permissions.
-<b>Testing and Quality Assurance:</b>
--          Implement rigorous testing practices to ensure reliability and security.
--          Unit Testing: using Jasmine Unit Test Framework
--          Integration Testing: Using CI/CD in Azure Pipeline
--          Smoke Testing: Testing based on Smoke Scenario
--          End to End testing: Manual test of all features
--          Codacy: Code Coverage and Quality
-<b>Continuous Integration/Continuous Deployment (CI/CD):</b>
--           Set up Azure DevOps pipelines for automated testing, deployment, and monitoring.
-![Azure CI/CD Flow](https://github.com/sabudanakichdi/to-do-list-with-friends/blob/main/images/WeDoApp_CICD.jpg)
+### Working team meetings
+These meetings form the core of the team’s collaboration and can be used for brainstorming, pair-programming, debugging, prototyping, internal reviews of each other’s work, etc.  Except for the weekly status meetings, these are done without the manager’s (the instructor) involvement.   Often it can be done by the team during the time of the scheduled class while other teams are having status meetings, but this may not be convenient if the team is a hybrid mix where some members are on campus while others are remote.   
+
+Whether you have your working meetings during class time or not, each team should also agree upon some recurring time(s) when to meet to work as a group in case it is needed.   State here what has been agreed upon for the working team meetings.
+
+### Issues meetings
+If a problem does arise, never surprise your manager.  Schedule a meeting at his or her earliest convenience.  This section describes how alerts will arise and the governance of when to trigger an alert – usually after a discussion at a working team meeting.
+
+### Status meetings
+Status meetings are meetings where the project manager and/or project leader reports on status to the instructor.   These will occur weekly over the duration of the project during scheduled class time with the entire team present so they can all speak to any questions of status to the instructor.
+
+## Timeline and Milestones
+
+Look forward for the next 10 to 13 weeks and plan out a set of target milestones (estimated) that the team expects to meet over the duration of the project, culminating in the final presentation at the end of the semester.
+
+## Risks
+Describe any risks that you see for this project, and how they will be track and monitored.
+
+## Assumptions 
+State any assumptions you have about this project.
