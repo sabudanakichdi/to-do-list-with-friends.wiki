@@ -34,5 +34,9 @@ Look forward for the next 10 to 13 weeks and plan out a set of target milestones
 <b>Integration failure</b><br/>
 Code Review: No merge direct merge to main branch. Feature branch will be used to develop certain features and then merged into the main branch after a successful PR Review.
 
+Scope Creep: Expanding project scope beyond initial requirements. Strict adherence to the project scope document and change control procedures should be done.
+ 
+Inadequate Testing: If testing is not thorough, critical issues may go unnoticed, leading to poor platform quality. We need to establish a comprehensive testing plan, including unit, integration, and user acceptance testing and continuously monitor and track test coverage and results. Conduct test reviews to identify and address gaps.
+
 ## Assumptions 
 State any assumptions you have about this project.
