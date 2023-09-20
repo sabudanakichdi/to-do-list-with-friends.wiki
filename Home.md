@@ -48,7 +48,7 @@ Code Review: No merge direct merge to main branch. Feature branch will be used t
 <b>Scope Creep:</b><br/>
 Expanding project scope beyond initial requirements. Strict adherence to the project scope document and change control procedures should be done.
 <br/>
-<b>Inadequate Testing:</b><br\>
+<b>Inadequate Testing:</b><br/>
 If testing is not thorough, critical issues may go unnoticed, leading to poor platform quality. We need to establish a comprehensive testing plan, including unit, integration, and user acceptance testing, and continuously monitor and track test coverage and results. Conduct test reviews to identify and address gaps.
 <br/>
 
