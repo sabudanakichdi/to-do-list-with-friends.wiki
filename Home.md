@@ -24,7 +24,9 @@ Every Wednesday 6:30pm to 7:30pm
 ### Issues meetings
 
 Issue meetings will be called Triage calls, and will be at fixed schedules since the team does not have availability apart from this time. This meeting will only happen if there's any blocker. Apart from these issue meetings, any internal code issues that can be resolved one on one will take place during these below-mentioned times.
-Triage meeting every Monday, Thursday, and Saturday 10am to 11am, Wednesday 8pm to 9pm
+<br/><b>Triage meeting </b>
+<br/>Every Monday, Thursday, and Saturday 10am to 11am 
+<br/>Every Wednesday 8pm to 9pm
 
 
 ### Status meetings
