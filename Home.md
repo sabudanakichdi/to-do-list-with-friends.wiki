@@ -7,11 +7,11 @@
 - Project Manager: Ashay
 - Development Lead: Divyamshu
 - Architect: Prateek
-- Frontend Developers: Ashay, Akash, Divyamshu
-- Backend Developers: 
+- Frontend Developers: Ashay, Akash
+- Backend Developers: Ashay, Divyamshu
 - DevOps lead: Prateek
 - Test Lead: Pranay
-- UX Designer: Akash, Divyamshu
+- UX Designer: Akash
 - Risk Management: Akash
 - Requirements Engineer: Prateek
 
