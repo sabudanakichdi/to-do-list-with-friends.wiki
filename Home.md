@@ -53,4 +53,4 @@ If testing is not thorough, critical issues may go unnoticed, leading to poor pl
 <br/>
 
 ## Assumptions 
-No Assumptions
+<b>User Adoption and Engagement:</b> Assumption that users will adopt the platform and actively engage with it for task management. This assumes that there is a genuine need for such a platform within your target user groups.
