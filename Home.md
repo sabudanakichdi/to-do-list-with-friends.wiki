@@ -22,15 +22,22 @@
 Every Wednesday 6:30pm to 7:30pm
 
 ### Issues meetings
-If a problem does arise, never surprise your manager.  Schedule a meeting at his or her earliest convenience.  This section describes how alerts will arise and the governance of when to trigger an alert – usually after a discussion at a working team meeting.
+
+Issue meetings will be called Triage calls, and will be at fixed schedules since the team does not have availability apart from this time. This meeting will only happen if there's any blocker. Apart from these issue meetings, any internal code issues that can be resolved one on one will take place during these below-mentioned times.
+Triage meeting every Monday, Thursday, and Saturday 10am to 11am, Wednesday 8pm to 9pm
+
 
 ### Status meetings
 Monday, Thursday, Saturday 9am to 9:30am
 
 ## Timeline and Milestones
-Milestones will be bi-weekly which will mark the end of Sprints.
-<br/><b>Sprint 1:</b> Service Architecture, UI WireFrames, API Openspec Documentation
-<br/><b>Sprint 2:</b> Login, 
+Milestones will be bi-weekly which will mark the end of Sprints. This are estimated timelines and will change based of Team velocity
+<br/><b>Sprint 1:</b> Service Architecture, UI WireFrames, API Openspec Documentation, DB schema
+<br/><b>Sprint 2:</b> CI/CD Configuration, Login, Task management Page and Apis, Dashboard APIs, Search APIs
+<br/><b>Sprint 3:</b> Dashboard UI, Search UI, Notification APIs, Collaboration APIS
+<br/><b>Sprint 4:</b> Collaboration UI, Unit test cases for Login, Task management Page and Apis, Dashboard APIs, Search APIs
+<br/><b>Sprint 5:</b> Bug Fixes Unit test cases for Collaboration APIS, Smoke Testing, End to End Testing
+<br/><b>Sprint 6:</b> Bug Fixes and Testing
 
 ## Risks
 <b>Integration failure</b><br/>
@@ -40,7 +47,8 @@ Code Review: No merge direct merge to main branch. Feature branch will be used t
 Expanding project scope beyond initial requirements. Strict adherence to the project scope document and change control procedures should be done.
 <br/>
 <b>Inadequate Testing:</b><br\>
-If testing is not thorough, critical issues may go unnoticed, leading to poor platform quality. We need to establish a comprehensive testing plan, including unit, integration, and user acceptance testing and continuously monitor and track test coverage and results. Conduct test reviews to identify and address gaps.
+If testing is not thorough, critical issues may go unnoticed, leading to poor platform quality. We need to establish a comprehensive testing plan, including unit, integration, and user acceptance testing, and continuously monitor and track test coverage and results. Conduct test reviews to identify and address gaps.
 <br/>
+
 ## Assumptions 
-State any assumptions you have about this project.
+No Assumptions
