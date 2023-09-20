@@ -3,16 +3,17 @@
 
 ## Roles
 
-- Project Lead:
-- Project Manager:
-- Development Lead:
+- Project Lead: Richard
+- Project Manager: Ashay
+- Development Lead: Divyamshu
 - Architect: Prateek
-- Developers:
+- Frontend Developers: Ashay, Akash, Divyamshu
+- Backend Developers: 
 - DevOps lead: Prateek
-- Test Lead:
-- UX Designer:
-- Risk Management:
-- Requirements Engineer:
+- Test Lead: Pranay
+- UX Designer: Akash, Divyamshu
+- Risk Management: Akash
+- Requirements Engineer: Prateek
 
 ## Communications Plan
 
@@ -27,16 +28,19 @@ If a problem does arise, never surprise your manager.  Schedule a meeting at his
 Monday, Thursday, Saturday 9am to 9:30am
 
 ## Timeline and Milestones
-
-Look forward for the next 10 to 13 weeks and plan out a set of target milestones (estimated) that the team expects to meet over the duration of the project, culminating in the final presentation at the end of the semester.
+Milestones will be bi-weekly which will mark the end of Sprints.
+<br/><b>Sprint 1:</b> Service Architecture, UI WireFrames, API Openspec Documentation
+<br/><b>Sprint 2:</b> Login, 
 
 ## Risks
 <b>Integration failure</b><br/>
 Code Review: No merge direct merge to main branch. Feature branch will be used to develop certain features and then merged into the main branch after a successful PR Review.
-
-Scope Creep: Expanding project scope beyond initial requirements. Strict adherence to the project scope document and change control procedures should be done.
- 
-Inadequate Testing: If testing is not thorough, critical issues may go unnoticed, leading to poor platform quality. We need to establish a comprehensive testing plan, including unit, integration, and user acceptance testing and continuously monitor and track test coverage and results. Conduct test reviews to identify and address gaps.
-
+<br/>
+<b>Scope Creep:</b><br/>
+Expanding project scope beyond initial requirements. Strict adherence to the project scope document and change control procedures should be done.
+<br/>
+<b>Inadequate Testing:</b><br\>
+If testing is not thorough, critical issues may go unnoticed, leading to poor platform quality. We need to establish a comprehensive testing plan, including unit, integration, and user acceptance testing and continuously monitor and track test coverage and results. Conduct test reviews to identify and address gaps.
+<br/>
 ## Assumptions 
 State any assumptions you have about this project.
