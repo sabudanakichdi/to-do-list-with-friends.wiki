@@ -36,42 +36,42 @@ Azure Cloud Services:
 ### Container view
 
 
-## Non-Functional requirements
+### Non-Functional requirements
 Non-functional requirements (NFRs) for the "To Do List" collaborative task management platform with friends can help ensure that the application not only meets its functional requirements but also delivers a high-quality, secure, and performant user experience. Here are some non-functional requirements for this project:
-- Performance:
+##Performance:
 * Response Time: The application should respond to user interactions (e.g., task creation, updates) within 1-2 seconds to provide a snappy user experience.
 * Scalability: The platform should handle an increasing number of users and tasks while maintaining performance. It should scale horizontally to accommodate growth.
-Security:
+##Security:
 * Data Encryption: All data should be encrypted at rest and in transit to protect user information and task data.
 * Authentication and Authorization: Implement secure user authentication using JWT, and ensure that role-based access control (RBAC) is enforced to restrict access to specific features and data.
-Availability and Reliability:
+##Availability and Reliability:
 * Uptime: Aim for at least 99.9% uptime, ensuring that the platform is available and reliable for users.
 * Disaster Recovery: Implement a disaster recovery plan to minimize downtime in the event of server or infrastructure failures.
-Data Backup and Recovery:
+##Data Backup and Recovery:
 * Regular Backups: Schedule automated backups of user data to prevent data loss.
 * Data Recovery: Develop a data recovery process to restore user data in case of accidental deletion or corruption.
-Scalability:
+##Scalability:
 * Horizontal Scaling: Ensure that the application can scale horizontally by adding more server instances to handle increased user loads.
 * Vertical Scaling: Implement vertical scaling mechanisms to accommodate increased data storage and processing requirements.
-Usability:
+##Usability:
 * Accessibility: Ensure that the platform complies with accessibility standards (e.g., WCAG) to make it accessible to users with disabilities.
 * Cross-Platform Compatibility: The application should function smoothly on various platforms, including web browsers and desktops.
 * Performance Optimization: Continuously optimize the user interface to improve load times and responsiveness.
-Compliance:
+##Compliance:
 * GDPR Compliance: Ensure compliance with data protection regulations such as GDPR, including providing mechanisms for user data access and deletion.
 * Legal Compliance: Comply with other relevant legal and regulatory requirements based on the regions where the platform is available.
-Documentation:
+##Documentation:
 * User Documentation: Provide comprehensive user documentation to help users navigate and utilize the platform effectively.
 * Developer Documentation: Create detailed developer documentation, including API documentation and guidelines for contributing to the project.
-Monitoring and Analytics:
+##Monitoring and Analytics:
 * Monitoring: Implement monitoring and alerting tools to proactively detect and address issues related to performance, security, and availability.
 * Analytics: Collect and analyze user behavior and platform usage data to improve the user experience and identify areas for enhancement.
-Code Quality and Testing:
+##Code Quality and Testing:
 * Code Quality: Enforce code quality standards and continuous code reviews using tools like Codacy.
 * Testing: Perform comprehensive testing, including unit testing, integration testing, smoke testing, and end-to-end testing, to ensure the platform's reliability and correctness.
-Continuous Integration/Continuous Deployment (CI/CD):
+##Continuous Integration/Continuous Deployment (CI/CD):
 * CI/CD Pipeline: Maintain a robust CI/CD pipeline using Azure DevOps to automate testing, deployment, and monitoring processes.
-External Integrations:
+##External Integrations:
 * Third-Party Integrations: Ensure that any third-party services or integrations used in the platform are well-documented and tested for reliability.
 These non-functional requirements are crucial for ensuring the "To Do List" platform delivers a secure, reliable, and high-performance experience to users and complies with relevant regulations and quality standards.
 
