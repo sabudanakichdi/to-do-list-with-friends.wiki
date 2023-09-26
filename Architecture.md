@@ -28,6 +28,8 @@ Codacy: Code Coverage and Quality
 
 ### High-level Context view
 Add architectural diagram
+![Architectural diagram](https://github.com/sabudanakichdi/to-do-list-with-friends/blob/main/images/archdiag.jpg)
+
 
 ### Container view
 
