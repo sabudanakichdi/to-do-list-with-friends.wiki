@@ -1,20 +1,20 @@
 ## Overview
 
-##Technology Stack
+## Technology Stack
 
-###Languages
+### Languages
 
-###Tools
+### Tools
 
-###Infrastructure
+### Infrastructure
 
-##Solution Design
+## Solution Design
 
-###High-level Context view
+### High-level Context view
 Add architectural diagram
 
-###Container view
+### Container view
 
-##Non-Functional requirements
+## Non-Functional requirements
 
-##Assumptions
+## Assumptions
