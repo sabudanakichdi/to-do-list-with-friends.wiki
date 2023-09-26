@@ -27,7 +27,7 @@ Azure Cloud Services:
 ## Solution Design
 
 ### High-level Context view
-High level
+
 ![Architectural diagram](https://github.com/sabudanakichdi/to-do-list-with-friends/blob/main/images/archdiag.jpg)
 
 
