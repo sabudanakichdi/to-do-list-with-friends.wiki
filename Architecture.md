@@ -24,7 +24,7 @@ Azure Cloud Services:
 *  Azure DevOps: For CI/CD pipelines and project management.
 
 ### Infrastructure
-
+EC2, DynamoDB, SNS
 
 ## Solution Design
 
