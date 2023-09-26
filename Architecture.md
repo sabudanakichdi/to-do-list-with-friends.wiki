@@ -38,9 +38,9 @@ High level
 
 
 ## Assumptions
--We assume that the user using the system will be computer literate, and have access to the internet at all times.
--The systems and services will be available and properly configured.
--The software will adhere to regulatory compliances.
--The software will be used in a secure network environment.
+- We assume that the user using the system will be computer literate, and have access to the internet at all times.
+- The systems and services will be available and properly configured.
+- The software will adhere to regulatory compliances.
+- The software will be used in a secure network environment.
 
 
