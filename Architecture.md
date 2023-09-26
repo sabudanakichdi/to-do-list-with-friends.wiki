@@ -1,4 +1,5 @@
 ## Overview
+In the architecture, the blocks are representative and each block may contain a Load balancer and an Autoscaling group for the specific type of the server. The user create a user login and corresponding data is fetched from the database by the api server, packaged into an api and consumed by the frontend. When a user updates a task, the server sends the request to the notification service that directly send the notification to the frontend bypassing the api server. The log server keeps log of the activities performed by the system. The database backs itself periodically to prevent data loss in case of a database failure.
 
 ## Technology Stack
 
@@ -20,14 +21,13 @@ Azure Cloud Services:
 *  Azure Active Directory: For user authentication and authorization.
 *  Azure Functions: For serverless functionality, such as email notifications or background tasks.
 *  Azure DevOps: For CI/CD pipelines and project management.
-Codacy: Code Coverage and Quality
 
 ### Infrastructure
 
 ## Solution Design
 
 ### High-level Context view
-Add architectural diagram
+High level
 ![Architectural diagram](https://github.com/sabudanakichdi/to-do-list-with-friends/blob/main/images/archdiag.jpg)
 
 
@@ -36,3 +36,4 @@ Add architectural diagram
 ## Non-Functional requirements
 
 ## Assumptions
+ 
