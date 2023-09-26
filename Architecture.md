@@ -10,6 +10,7 @@ MERN Stack:
 * Node.js: For server-side scripting and application logic.
 
 ### Languages
+JavaScript
 
 ### Tools
 
@@ -23,6 +24,7 @@ Azure Cloud Services:
 *  Azure DevOps: For CI/CD pipelines and project management.
 
 ### Infrastructure
+
 
 ## Solution Design
 
