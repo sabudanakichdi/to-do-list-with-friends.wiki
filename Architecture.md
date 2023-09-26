@@ -38,7 +38,7 @@ Azure Cloud Services:
 
 ## Non-Functional requirements
 Non-functional requirements (NFRs) for the "To Do List" collaborative task management platform with friends can help ensure that the application not only meets its functional requirements but also delivers a high-quality, secure, and performant user experience. Here are some non-functional requirements for this project:
-Performance:
+- Performance:
 * Response Time: The application should respond to user interactions (e.g., task creation, updates) within 1-2 seconds to provide a snappy user experience.
 * Scalability: The platform should handle an increasing number of users and tasks while maintaining performance. It should scale horizontally to accommodate growth.
 Security:
