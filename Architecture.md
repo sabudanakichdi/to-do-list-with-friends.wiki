@@ -84,5 +84,10 @@ These non-functional requirements are crucial for ensuring the "To Do List" plat
 - The systems and services will be available and properly configured.<br/>
 - The software will adhere to regulatory compliances.<br/>
 - The software will be used in a secure network environment.
+- The User devices are compatible.
+- The Users are able to provide correct credentials during authentication.
+- Users will provide genuine feedback and report issues with regards to feasibility.
+- The platform will not be under attack from unexpected sources.
+
 
 
