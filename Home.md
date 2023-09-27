@@ -41,6 +41,61 @@ Milestones will be bi-weekly which will mark the end of Sprints. This are estima
 <br/><b>Sprint 5:</b> Bug Fixes Unit test cases for Collaboration APIS, Smoke Testing, End to End Testing
 <br/><b>Sprint 6:</b> Bug Fixes and Testing
 
+## Requirements
+1. **User Registration and Authentication:**
+   - Users must be able to create accounts.
+   - Users should be able to log in securely.
+   - Password reset functionality should be provided.
+
+2. **Dashboard:**
+   - A user-friendly dashboard should be available upon login.
+   - The dashboard should display a summary of tasks and notifications.
+   
+3. **Task Management:**
+   - Users must be able to create tasks with titles, descriptions, and deadlines.
+   - Tasks should support categorization or tagging for better organization.
+   - Task priority levels (e.g., high, medium, low) should be available.
+   - Users should be able to assign tasks to other team members.
+   - Tasks should have status (e.g., to-do, in-progress, completed).
+   
+4. **Collaboration and Communication:**
+   - Users should be able to comment on tasks for collaboration.
+   - Notifications should be sent to users when they are assigned a task or when a task is updated.
+   
+5. **User Roles and Permissions:**
+   - Different user roles (e.g., project lead, developer, tester) should have different access levels and permissions.
+   - Access control should be implemented to restrict unauthorized access to certain features.
+
+6. **Scheduling and Meetings:**
+   - The platform should support scheduling team meetings and issue triage meetings.
+   - Users should be able to view and edit meeting schedules.
+
+7. **Version Control and Code Review:**
+   - The system should enforce version control for code development.
+   - Code review should be integrated into the platform.
+   
+8. **Testing and Quality Assurance:**
+   - The platform should support unit testing, integration testing, and end-to-end testing.
+   - Test results and coverage should be tracked and reported.
+   
+9. **Documentation:**
+   - API documentation should be available.
+   - Code documentation and comments should be encouraged for maintainability.
+
+10. **Continuous Integration and Continuous Deployment (CI/CD):**
+    - CI/CD pipelines should be configured for automated testing and deployment.
+    
+11. **User Experience (UX):**
+    - The platform should have an intuitive and user-friendly interface.
+    - UX design should be based on wireframes.
+
+12. **Project Timeline and Milestones:**
+    - The platform should provide a timeline view of project milestones.
+    
+
+These requirements should serve as a foundation for the development and implementation of the "We Do List" platform, ensuring that it meets the needs of the project team and its intended users while addressing potential risks and challenges.
+
+
 ## Risks
 <b>Integration failure</b><br/>
 Code Review: No merge direct merge to main branch. Feature branch will be used to develop certain features and then merged into the main branch after a successful PR Review.
