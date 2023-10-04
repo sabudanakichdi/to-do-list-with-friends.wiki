@@ -30,7 +30,7 @@ Azure Cloud Services:
 
 ### High-level Context view
 
-![Architectural diagram]("https://github.com/sabudanakichdi/to-do-list-with-friends/blob/main/images/High Level Diagram.jpg")
+![Architectural diagram]("https://github.com/sabudanakichdi/to-do-list-with-friends/blob/main/images/Highleveldiagram.png")
 
 
 ### Container view
