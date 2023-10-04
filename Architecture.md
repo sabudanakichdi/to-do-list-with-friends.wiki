@@ -29,12 +29,16 @@ Azure Cloud Services:
 ## Solution Design
 
 ### High-level Context view
-
 ![Architectural diagram](https://github.com/sabudanakichdi/to-do-list-with-friends/blob/main/images/Highleveldiagram.png)
-
 
 ### Container view
 ![Container View](https://github.com/sabudanakichdi/to-do-list-with-friends/blob/main/images/Contextdiag.jpeg)
+
+### Architectural Block Diagram
+![Container View](https://github.com/sabudanakichdi/to-do-list-with-friends/blob/main/images/archdiag.jpg)
+
+### Development Flow Diagram
+![Container View](https://github.com/sabudanakichdi/to-do-list-with-friends/blob/main/images/WeDoApp_CICD.jpg)
 
 ## Non-Functional requirements
 
