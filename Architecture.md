@@ -35,10 +35,10 @@ Azure Cloud Services:
 ![Container View](https://github.com/sabudanakichdi/to-do-list-with-friends/blob/main/images/Contextdiag.jpeg)
 
 ### Architectural Block Diagram
-![Container View](https://github.com/sabudanakichdi/to-do-list-with-friends/blob/main/images/archdiag.jpg)
+![Architectural View](https://github.com/sabudanakichdi/to-do-list-with-friends/blob/main/images/archdiag.jpg)
 
-### Development Flow Diagram
-![Container View](https://github.com/sabudanakichdi/to-do-list-with-friends/blob/main/images/WeDoApp_CICD.jpg)
+### CICD Flow Diagram
+![CICD Flow Diagram](https://github.com/sabudanakichdi/to-do-list-with-friends/blob/main/images/WeDoApp_CICD.jpg)
 
 ## Non-Functional requirements
 
