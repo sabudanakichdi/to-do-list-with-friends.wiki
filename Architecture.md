@@ -41,5 +41,12 @@ Azure Cloud Services:
 ![CICD Flow Diagram](https://github.com/sabudanakichdi/to-do-list-with-friends/blob/main/images/WeDoApp_CICD.jpg)
 
 
-
-
+## Assumptions
+- We assume that the user using the system will be computer literate, and have access to the internet at all times.<br/>
+- The systems and services will be available and properly configured.<br/>
+- The software will adhere to regulatory compliances.<br/>
+- The software will be used in a secure network environment.
+- The User devices are compatible.
+- The Users are able to provide correct credentials during authentication.
+- Users will provide genuine feedback and report issues with regards to feasibility.
+- The platform will not be under attack from unexpected sources.
