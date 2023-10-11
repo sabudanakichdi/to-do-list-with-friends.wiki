@@ -1,5 +1,5 @@
-# Project {NAME-OF-PROJECT} Status Update
-## {MID} of Sprint 1
+# Project We Do List Status Update
+## MID of Sprint 1
 ## Date:  2023-10-04 - 2023-10-11
 ## Major Project Feature Summary:
 
@@ -27,14 +27,14 @@
 
 ## Current Project Status Summary:   GREEN / AMBER / RED
 
-The project is close to complete, only fixing bugs. Enhancement of the product detail gathering is completed. We will test everything on development and then we will deploy it in production and run the final test.
-
+The project is begun and we have tentative design of the application along a basic initiation of the code.
 ## Team Status Summary:
-The team will continue with the development of the expense report feature, writing unit tests, and monitoring the CI/CD pipeline. Also, resolving any issues identified in the application.
+The team is ready to start development of a functional application and then focus on UI enhancement.
 
 ## Team Goals for the upcoming week: 
-- Integration of expense report feature on the front end.
-- Writing unit tests.
+- Frontend, backend project initiation
+- Creation of signin/signup functionality
+- basic UI
 
 
 ## Individual Team Member Status:
@@ -61,15 +61,8 @@ The team will continue with the development of the expense report feature, writi
 
   **Next week:** Trail of usability testing of the system. Updating final report.
 
-## Past week team activities:
-
-Description of activities in the past week and who was involved
-
-* Working group meeting (ALL) 04/15/2022
-* Pair programming & debugging (Bob & Carlos) 04/17/2022
-
 ## Team Project Decisions:
-* No changes since last week
+* Decisions on project workflow, selection of technology stack.
 
 ## Other Comments:
 No other comments
