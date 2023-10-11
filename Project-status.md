@@ -16,14 +16,7 @@
 |:--|:--|:-- |
 | Implementation of CI/CD pipeline Frontend | 🔶 | 50%  |
 | Implementation of CI/CD pipeline Backend | 🔶 | 50% |
-| Sign Up / Sign In | ✅ | 0% |
-| Create delete group | ✅ | 0% |
-| Add/ remove users from group| ✅ | 100% |
-| Scan barcode  | ✅ | 100% |
-| Add expired item to a list | ✅ | 100% |
-| Estimate the expiration date based on the product category type | ✅ | 100% |
-| ... | ✅ | 100% |
-
+| Figma wireframes | 🔶 | 50% |
 
 ## Current Project Status Summary:   GREEN / AMBER / RED
 
@@ -39,27 +32,25 @@ The team is ready to start development of a functional application and then focu
 
 ## Individual Team Member Status:
 
-* **Alice**: Working on the expense report feature. Writing unit testing.
+* **Ashay**: Working on Wireframes.
     
-  **Next week:** Deploy the expense report and write automated testing.
+  **Next week:** Initiation of signup/signin
 
-* **Bob**: Bug solving and writing unit test.
+* **Prateek**: Project initiation for docker setup.
 
-  **Next week:** Continue Writing unit tests and Bug fixing.
+  **Next week:** Continue monitor and fixing problems in CI/CD pipelines and project workflow.
 
-* **Carlos**: Worked on the Enhancing the product detail gathering.
+* **Divyamshu**: Working on Wireframes.
 
-  **Next week:**  Continue Writing unit tests and deploy the Enhancing the product detail gathering endpoint on staging.
+  **Next week:**  Initializing backend project apis.
 
-* **Divyesh**: Manually testing the application.
+* **Pranay**: Working on Wireframes.
 
-  **Next week:** Resolve the issue that occurred on the pipeline. Then continue monitoring the pipelines and manual testing the 
-                 application.
+  **Next week:** Initiation of test framework.
 
-* **Emol**: Created project status reports. Conducted Status meetings with the team and ran the manual test on the 
-              features developed.
+* **Akash**: Working on Wireframes.
 
-  **Next week:** Trail of usability testing of the system. Updating final report.
+  **Next week:** Initializing frontend themes and project structure.
 
 ## Team Project Decisions:
 * Decisions on project workflow, selection of technology stack.
