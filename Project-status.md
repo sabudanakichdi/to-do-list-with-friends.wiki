@@ -1,6 +1,6 @@
 # Project We Do List Status Update
-## MID of Sprint 1
-## Date:  2023-10-04 - 2023-10-11
+## END of Sprint 1
+## Date:  2023-10-11 - 2023-10-18
 ## Major Project Feature Summary:
 
 | Status | Symbol | 
@@ -14,27 +14,30 @@
 
 | Feature | Status | Completion Percentage |
 |:--|:--|:-- |
-| Implementation of CI/CD pipeline Frontend | 🔶 | 50%  |
-| Implementation of CI/CD pipeline Backend | 🔶 | 50% |
-| Figma wireframes | 🔶 | 50% |
+| Authentication | ⛔️ | 0%  |
+| Group Management | ⛔️ | 0% |
+| Task Management | ⛔️ | 0% |
+| Notification | ⛔️ | 0% |
 
 ## Current Project Status Summary:   GREEN / AMBER / RED
 
 The project is begun and we have tentative design of the application along a basic initiation of the code.
 ## Team Status Summary:
-The team is ready to start development of a functional application and then focus on UI enhancement.
+The team has decided on the UI wireframes and API structure, putting the team in a great position to start development.
 
 ## Team Goals for the upcoming week: 
-- Frontend, backend project initiation
-- Creation of signin/signup functionality
-- basic UI
-
+- Log in flow
+- Register user
+- Forgot Password
+- Navigation in application
+- Group API
+- Task API
 
 ## Individual Team Member Status:
 
-* **Ashay**: Working on Wireframes.
+* **Ashay**: Log in Wireframes.
     
-  **Next week:** Initiation of signup/signin
+  **Next week:** 
 
 * **Prateek**: Project initiation for docker setup.
 
