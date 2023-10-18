@@ -37,26 +37,26 @@ The team has decided on the UI wireframes and API structure, putting the team in
 
 * **Ashay**: Log in Wireframes.
     
-  **Next week:** 
+  **Next week:** Support
 
-* **Prateek**: Project initiation for docker setup.
+* **Prateek**: OpenSpec API Docs.
 
   **Next week:** Continue monitor and fixing problems in CI/CD pipelines and project workflow.
 
-* **Divyamshu**: Working on Wireframes.
+* **Divyamshu**: Task Management Wireframes.
 
   **Next week:**  Initializing backend project apis.
 
-* **Pranay**: Working on Wireframes.
+* **Pranay**: Dashboard Wireframes.
 
   **Next week:** Initiation of test framework.
 
-* **Akash**: Working on Wireframes.
+* **Akash**: Group Management Wireframes.
 
   **Next week:** Initializing frontend themes and project structure.
 
 ## Team Project Decisions:
-* Decisions on project workflow, selection of technology stack.
+* Decisions on wireframes and details.
 
 ## Other Comments:
 No other comments
