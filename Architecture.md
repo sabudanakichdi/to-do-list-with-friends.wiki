@@ -37,6 +37,9 @@ Azure Cloud Services:
 ### Architectural Block Diagram
 ![Architectural View](https://github.com/sabudanakichdi/to-do-list-with-friends/blob/main/images/archdiag.jpg)
 
+### Service Architecture
+![Service Architecture](https://github.com/sabudanakichdi/to-do-list-with-friends/blob/main/images/Service%20Architecture.drawio.svg)
+
 ### CICD Flow Diagram
 ![CICD Flow Diagram](https://github.com/sabudanakichdi/to-do-list-with-friends/blob/main/images/WeDoApp_CICD.jpg)
 
