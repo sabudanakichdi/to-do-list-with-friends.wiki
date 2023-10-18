@@ -18,6 +18,9 @@
 | Group Management | ⛔️ | 0% |
 | Task Management | ⛔️ | 0% |
 | Notification | ⛔️ | 0% |
+| Search| ⛔️ | 0% |
+| Paginations| ⛔️ | 0% |
+| Email Notifications| ⛔️ | 0% |
 
 ## Current Project Status Summary:   GREEN / AMBER / RED
 
