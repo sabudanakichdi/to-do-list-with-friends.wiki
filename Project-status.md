@@ -90,42 +90,39 @@ No other comments
 
 ## Current Project Status Summary:   GREEN / AMBER / RED
 
-Started development of UI for Group Management, Login register. API for Task and group management, login, register.
+Started development of Authentication, Group Management, Task Management. API for Task and group management, login, register.
 ## Team Status Summary:
 The team has decided on the UI wireframes and API structure, putting the team in a great position to start development.
 
 ## Team Goals for the upcoming week: 
-- Log in flow
-- Register user
-- Forgot Password
-- Navigation in application
-- Group API
-- Task API
+- Password Recovery and Auth completion
+- Group Management
+- Task Management
 
 ## Individual Team Member Status:
 
 * **Ashay**: Log in functionality.
     
-  **Next week:** Support
+  **Next week:** Log in completion with password recovery
 
-* **Prateek**: OpenSpec API Docs.
+* **Prateek**: Group Management API.
 
-  **Next week:** Continue monitor and fixing problems in CI/CD pipelines and project workflow.
+  **Next week:** Member Management API
 
-* **Divyamshu**: Task Management Wireframes.
+* **Divyamshu**: Task Management UI.
 
-  **Next week:**  Initializing backend project apis.
+  **Next week:**  Task Management UI and support for integration with Backend.
 
-* **Pranay**: Dashboard Wireframes.
+* **Pranay**: Task Management API.
 
-  **Next week:** Initiation of test framework.
+  **Next week:** Task Management Integration with UI.
 
-* **Akash**: Group Management Wireframes.
+* **Akash**: Group Management UI.
 
-  **Next week:** Initializing frontend themes and project structure.
+  **Next week:** Group Management API integration.
 
 ## Team Project Decisions:
-* Decisions on wireframes and details.
+* Clarification of the development workflows and discussions to eliminate ambiguity.
 
 ## Other Comments:
 No other comments
