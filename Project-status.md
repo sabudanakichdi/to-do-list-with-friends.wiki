@@ -126,3 +126,65 @@ The team has decided on the UI wireframes and API structure, putting the team in
 
 ## Other Comments:
 No other comments
+
+# Project We Do List Status Update
+## END or of Sprint 2
+## Date:  2023-10-25 - 2023-11-01
+## Major Project Feature Summary:
+
+| Status | Symbol | 
+|:--|:--|
+| Completed | ✅ |
+| In Progress | 🔶 |
+| Pending | ⛔️ |
+
+
+**Major Project Feature % completed to date**
+
+| Feature | Status | Completion Percentage |
+|:--|:--|:-- |
+| Authentication | ✅ | 100%  |
+| Group Management | ✅ | 100% |
+| Task Management | ✅ | 100% |
+| Notification | ⛔️ | 0% |
+| Search| ⛔️ | 0% |
+| Paginations| ⛔️ | 0% |
+| Email Notifications| ⛔️ | 0% |
+
+## Current Project Status Summary:   GREEN / AMBER / RED
+GREEN
+## Team Status Summary:
+Basic flow of the application is done with minor fixes needed.
+
+## Team Goals for the upcoming week: 
+- Password Recovery and Auth completion
+- Group Management
+- Task Management
+
+## Individual Team Member Status:
+
+* **Ashay**: Log in completion with password recovery.
+    
+  **Next week:** Log in completion with password recovery
+
+* **Prateek**: Member Management API.
+
+  **Next week:** Member Management API
+
+* **Divyamshu**: Task Management UI and support for integration with Backend.
+
+  **Next week:**  Task Management UI and support for integration with Backend.
+
+* **Pranay**: Task Management Integration with UI.
+
+  **Next week:** Task Management Integration with UI.
+
+* **Akash**: Group Management API integration.
+
+  **Next week:** Group Management API integration.
+
+## Team Project Decisions:
+* Clarification of the development workflows and discussions to eliminate ambiguity.
+
+## Other Comments:
+No other comments
