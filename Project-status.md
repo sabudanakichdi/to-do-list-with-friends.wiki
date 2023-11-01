@@ -143,9 +143,9 @@ No other comments
 
 | Feature | Status | Completion Percentage |
 |:--|:--|:-- |
-| Authentication | ✅ | 100%  |
-| Group Management | ✅ | 100% |
-| Task Management | ✅ | 100% |
+| Authentication | 🔶 | 90%  |
+| Group Management | 🔶 | 90% |
+| Task Management | 🔶 | 90% |
 | Notification | ⛔️ | 0% |
 | Search| ⛔️ | 0% |
 | Paginations| ⛔️ | 0% |
