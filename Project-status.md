@@ -188,3 +188,62 @@ Basic flow of the application is done with minor fixes needed.
 
 ## Other Comments:
 No other comments
+
+# Project We Do List Status Update
+## MID or of Sprint 3
+## Date:  2023-11-01 - 2023-11-07
+## Major Project Feature Summary:
+
+| Status | Symbol | 
+|:--|:--|
+| Completed | ✅ |
+| In Progress | 🔶 |
+| Pending | ⛔️ |
+
+
+**Major Project Feature % completed to date**
+
+| Feature | Status | Completion Percentage |
+|:--|:--|:-- |
+| Authentication | 🔶 | 90%  |
+| Group Management | 🔶 | 90% |
+| Task Management | 🔶 | 90% |
+| Notification | 🔶 | 30% |
+| Search| ⛔️ | 0% |
+| Email Notifications| 🔶 | 30% |
+
+## Current Project Status Summary:   GREEN / AMBER / RED
+GREEN
+## Team Status Summary:
+Basic flow of the application is done with minor fixes needed.
+
+## Team Goals for the upcoming week: 
+- Completion of assigned tasks
+
+## Individual Team Member Status:
+
+* **Ashay**: Log in completion with password recovery.
+    
+  **Next week:** Log in completion with password recovery
+
+* **Prateek**: Member Management API.
+
+  **Next week:** Member Management API
+
+* **Divyamshu**: Task Management UI and support for integration with Backend.
+
+  **Next week:**  Task Management UI and support for integration with Backend.
+
+* **Pranay**: Task Management Integration with UI.
+
+  **Next week:** Task Management Integration with UI.
+
+* **Akash**: Group Management API integration.
+
+  **Next week:** Group Management API integration.
+
+## Team Project Decisions:
+* Complete tasks to assigned while immediately communicating for any blockers.
+
+## Other Comments:
+No other comments
