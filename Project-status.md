@@ -222,21 +222,21 @@ Basic flow of the application is done with minor fixes needed.
 
 ## Individual Team Member Status:
 
-* **Ashay**: Log in completion with password recovery.
+* **Ashay**: Email Notification.
     
-  **Next week:** Log in completion with password recovery
+  **Next week:** integration
 
 * **Prateek**: Member Management API.
 
-  **Next week:** Member Management API
+  **Next week:** Integration
 
-* **Divyamshu**: Task Management UI and support for integration with Backend.
+* **Divyamshu**: Dashboard UI.
 
-  **Next week:**  Task Management UI and support for integration with Backend.
+  **Next week:**  Dashboard Integration.
 
-* **Pranay**: Task Management Integration with UI.
+* **Pranay**: Task Management and group management Integration.
 
-  **Next week:** Task Management Integration with UI.
+  **Next week:** Task Management and group management Integration.
 
 * **Akash**: Group Management API integration.
 
