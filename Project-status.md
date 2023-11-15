@@ -264,12 +264,12 @@ No other comments
 
 | Feature | Status | Completion Percentage |
 |:--|:--|:-- |
-| Authentication | ✅ | 100%  |
-| Group Management | ✅ | 100% |
-| Task Management | ✅ | 100% |
+| Authentication | 🔶 | 95%  |
+| Group Management | 🔶 | 95% |
+| Task Management | 🔶 | 95% |
 | Notification | 🔶 | 30% |
 | Search| ⛔️ | 0% |
-| Email Notifications| 🔶 | 30% |
+| Email Notifications| 🔶 | 70% |
 
 ## Current Project Status Summary:   GREEN / AMBER / RED
 GREEN
