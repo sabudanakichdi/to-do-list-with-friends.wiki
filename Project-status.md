@@ -272,7 +272,7 @@ No other comments
 | Email Notifications| 🔶 | 70% |
 
 ## Current Project Status Summary:   GREEN / AMBER / RED
-AMBER
+GREEN
 ## Team Status Summary:
 Basic flow of the application is done with minor fixes needed.
 
