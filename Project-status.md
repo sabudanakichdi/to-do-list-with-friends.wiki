@@ -283,23 +283,23 @@ Basic flow of the application is done with minor fixes needed.
 
 * **Ashay**: Email Notification.
     
-  **Next week:** integration
+  **Next week:** Notifications.
 
-* **Prateek**: Member Management API.
+* **Prateek**: Deployment.
 
-  **Next week:** Integration
+  **Next week:** Resolving deployment issues
 
-* **Divyamshu**: Dashboard UI.
+* **Divyamshu**: Dashboard UI Completion.
 
   **Next week:**  Dashboard Integration.
 
 * **Pranay**: Task Management and group management Integration.
 
-  **Next week:** Task Management and group management Integration.
+  **Next week:** Testcases.
 
-* **Akash**: Group Management API integration.
+* **Akash**: Group Management UI Issues.
 
-  **Next week:** Group Management API integration.
+  **Next week:** Group Management UI Fixes and assimilation into project.
 
 ## Team Project Decisions:
 * Complete tasks to assigned while immediately communicating for any blockers.
