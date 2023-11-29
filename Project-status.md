@@ -326,14 +326,14 @@ No other comments
 | Authentication | 🔶 | 95%  |
 | Group Management | 🔶 | 95% |
 | Task Management | 🔶 | 95% |
-| Notification | 🔶 | 30% |
+| Notification | 🔶 | 95% |
 | Search| ⛔️ | 0% |
 | Email Notifications| 🔶 | 70% |
 
 ## Current Project Status Summary:   GREEN / AMBER / RED
 GREEN
 ## Team Status Summary:
-Basic flow of the application is done with minor fixes needed.
+Basic flow of the application is done and fixing bugs and resolving issues found while testing.
 
 ## Team Goals for the upcoming week: 
 - Completion of assigned tasks
@@ -342,15 +342,15 @@ Basic flow of the application is done with minor fixes needed.
 
 * **Ashay**: Email Notification.
     
-  **Next week:** Notifications.
+  **Next week:** Testing.
 
 * **Prateek**: Deployment.
 
-  **Next week:** Resolving deployment issues
+  **Next week:** Testing
 
 * **Divyamshu**: Dashboard UI Completion.
 
-  **Next week:**  Dashboard Integration.
+  **Next week:**  Testing.
 
 * **Pranay**: Task Management and group management Integration.
 
@@ -358,10 +358,10 @@ Basic flow of the application is done with minor fixes needed.
 
 * **Akash**: Group Management UI Issues.
 
-  **Next week:** Group Management UI Fixes and assimilation into project.
+  **Next week:** Testing.
 
 ## Team Project Decisions:
-* Complete tasks to assigned while immediately communicating for any blockers.
+* Complete Tests and communicate any issues.
 
 ## Other Comments:
 No other comments
